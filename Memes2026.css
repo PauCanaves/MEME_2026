@@ -1,0 +1,91 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url("Imatges/nova\ imatge\ fondo\ titol.jpg");
+}
+
+header {
+    background-image: url("Imatges/nova\ imatge\ fondo\ titol.jpg");
+    text-align: center;
+    padding: 40px;
+}
+.titol {
+    color:  beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.cataleg{
+    color: aliceblue;
+    padding-left : 30px;
+}
+.titol img {
+    width: 100px;
+    height: auto;
+    border-radius: 10px;
+}
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+.presentacio {
+    background-image: url("Imatges/fondo\ titol\ 2.png");
+    text-align: center;
+    padding: 50px;
+}
+
+.memes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    padding-left: 30px;
+}
+
+.meme {
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    width: 250px;
+    text-align: center;
+}
+
+.meme h3 {
+    font-size: 22px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.meme img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.meme p {
+    font-size: 16px;
+}
+
+footer {
+    background-color: #151515;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.primer {
+    color: gold;
+}
+.segón {
+    color: gray;
+}
+.tercer {
+    color: orange;
+}
